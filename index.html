@@ -1285,6 +1285,20 @@ body{overflow-x:hidden}
   #realisations .work-art {background-position: center, 45% center;}
 }
 
+/* Réalisation Carrot Paris : styles limités à cette nouvelle fiche. */
+#realisations .work-entry--carrot { margin-top: 28px; }
+#realisations .work-entry--carrot .work-art {
+  background-image: url("carrot-paris.jpg");
+  background-position: center center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-color: #F7E5D1;
+}
+@media (min-width: 1025px) {
+  #realisations .work-entry--carrot .work-content { order: 1; }
+  #realisations .work-entry--carrot .work-art { order: 2; }
+}
+
 </style>
 </head>
 <body>
@@ -1456,6 +1470,16 @@ body{overflow-x:hidden}
         <h3 class="work-head">Greed &amp; Wishes<br><span style="font-size:.62em;color:var(--text-muted)">Erano Romicin</span></h3>
         <p class="work-body">Suite Sonore a accompagné l'artiste Erano Romicin pour son exposition <em>Greed &amp; Wishes</em> à Paris, avec une playlist sur mesure reflétant son univers artistique. Près de neuf heures de musique, organisées en quatre séquences pour faire évoluer l'ambiance tout au long de l'exposition.</p>
         <a class="work-link" href="https://open.spotify.com/playlist/40O2Xfvt9oAi6xnHQULtEF" target="_blank" rel="noopener noreferrer" aria-label="Écouter la playlist Greed and Wishes sur Spotify">Écouter la playlist sur Spotify <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+    <article class="work-entry work-entry--carrot">
+      <div class="work-art" role="img" aria-label="Illustration de la façade du restaurant Carrot Paris"></div>
+      <div class="work-content">
+        <span class="work-tag">Restaurant · Paris</span>
+        <h3 class="work-head">Carrot Paris</h3>
+        <p class="work-body">Suite Sonore a conçu la programmation musicale spéciale Tea Time de Carrot, un restaurant et salon de thé franco-britannique situé à Saint-Germain-des-Prés.</p>
+        <p class="work-body">Une sélection sur mesure inspirée de la culture musicale britannique et de la scène londonienne, mêlant classiques de différentes générations, artistes contemporains et références françaises. La programmation évolue au fil de la journée, des sonorités folk et acoustiques vers des morceaux plus rythmés et groovy.</p>
+        <a class="work-link" href="https://open.spotify.com/playlist/1wbetYnIPEX9vtVa4mUqm0?si=IrzqbxQ9Ql-1rL8PrPQdvQ" target="_blank" rel="noopener noreferrer" aria-label="Écouter la playlist Carrot Paris sur Spotify">Écouter la playlist sur Spotify <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   </div>
